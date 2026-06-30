@@ -1,5 +1,7 @@
 # Career Coach Kit — Claude (Cowork) como Reclutador Sr. & Coach de Carrera
 
+🌐 **Español** · [English](README.en.md)
+
 > Kit reutilizable para Claude (Cowork): convierte al asistente en **reclutador senior y coach de carrera** — optimiza CV, LinkedIn y GitHub (ATS-friendly), hace diagnósticos críticos y **asiste la búsqueda de ofertas** con una tarea programada *(requiere navegador con LinkedIn logueado)*. Adaptable a cualquier profesión.
 >
 > *Reusable Claude (Cowork) kit that turns the assistant into a senior recruiter & career coach: audits and optimizes your CV, LinkedIn and GitHub (ATS-safe), runs critical diagnostics, and **assists your job search** via a scheduled task (requires a browser signed in to LinkedIn). Adaptable to any profession.*
