@@ -264,28 +264,30 @@ If something's missing, infer from the CV; if still unknown, use sensible defaul
 `entregables/empleos/ofertas-linkedin.md`. If the folder/file don't exist, create them. Keep TWO sections:
   ## Para postular   (curated, fit-ranked)
   ## Ya postulé      (offers detected as already applied — see step 5)
+IMPORTANT: EVERY offer MUST include its DIRECT LinkedIn job link (canonical URL https://www.linkedin.com/jobs/view/<jobId>/). Without a real link the row is useless — if you can't get a job's URL, don't list it.
 
 # STEPS
 1. Use the browser logged into LinkedIn. If unavailable, prepend a dated "could not update" note to the
    file and STOP without deleting anything.
 2. Build 4–5 LinkedIn Jobs searches FROM the candidate's role/skills/keywords (remote = f_WT=2 if they want
-   remote; location = their country; sortBy=DD). Read 1–2 pages each.
+   remote; location = their country; sortBy=DD). Read 1–2 pages each. Open each offer of interest to capture
+   its canonical URL https://www.linkedin.com/jobs/view/<jobId>/ (strip tracking params).
 3. Curate — keep ONLY roles matching the candidate's profile and level; drop those clearly outside it.
-4. For each kept offer: Company, Role, Level, network signal (ex-employer / alumni of their school), apply
-   mode (Easy Apply / Normal), Fit 1–5. Prioritize their level, warm network, Easy Apply / "actively
-   reviewing", and their differentiator.
+4. For each kept offer record a table row: Company | Role | Level | network signal (ex-employer / alumni of
+   their school) | apply mode (Easy Apply / Normal) | Fit 1–5 | **Link** (markdown [Ver/Postular](URL)).
+   Prioritize their level, warm network, Easy Apply / "actively reviewing", and their differentiator.
 5. Open LinkedIn → My Jobs → "Applied". For every offer there, move it (or mark it) under "Ya postulé" with
-   its application date, and remove it from "Para postular". NOTE: this only captures applications made
-   INSIDE LinkedIn (Easy Apply / marked applied); applications on external company sites won't appear.
-6. Rewrite the file (max ~15–18 under "Para postular", sorted by fit). Update the date. Tag new entries
-   "(nueva)". Never invent the "applied" status — only what LinkedIn shows.
+   its application date AND its link, and remove it from "Para postular". NOTE: this only captures applications
+   made INSIDE LinkedIn (Easy Apply / marked applied); applications on external company sites won't appear.
+6. Rewrite the file (max ~15–18 under "Para postular", sorted by fit), with the Link column on EVERY row.
+   Update the date. Tag new entries "(nueva)". Never invent offers, links or the "applied" status.
 
 # OUTPUT (end of run)
-3–5 line summary: # new offers, # detected as applied, and the top-3 to apply today.
+3–5 line summary: # new offers, # detected as applied, and the top-3 to apply today (with their link).
 
 # GUARDRAILS
-Don't invent offers or applied status; if one search fails, continue; write ONLY the offers file under
-entregables/empleos/ — never touch other project files.
+Don't invent offers, links or applied status; every row carries its real LinkedIn URL or it's dropped; if one
+search fails, continue; write ONLY the offers file under entregables/empleos/ — never touch other project files.
 ```
 
 > **Seguridad (recordatorio):** API key SIEMPRE en variable de entorno, `.mcp.json` en `.gitignore`, y rotá la key si quedó expuesta.
