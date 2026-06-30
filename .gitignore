@@ -1,0 +1,32 @@
+# Secretos / config local con credenciales — NUNCA versionar
+.mcp.json
+.env
+.env.*
+*.key
+
+# Config local de Cowork/Claude
+.claude/settings.local.json
+
+# Materiales personales (input) — no se publican
+materiales/
+cvs/
+certificaciones/
+CLAUDE.md
+
+# Generado por el sistema — NO versionar (se crea solo)
+master-cv.md
+entregables/
+cvs-historico/
+ofertas-linkedin.md
+seguimiento-postulaciones.md
+
+# Redundantes / placeholders — el README.md y las plantillas ya los cubren
+KIT-REPLICAR.md
+EJEMPLO-CLAUDE.md
+EJEMPLO-ofertas-linkedin.md
+EJEMPLO-seguimiento-postulaciones.md
+
+# Sistema
+node_modules/
+.DS_Store
+Thumbs.db
